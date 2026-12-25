@@ -1,0 +1,16 @@
+{
+ "knobs": {
+  "neon": {
+   "type": "ledring",
+   "colour": "ff3cc8"
+  }
+ },
+ "pages": {
+  "*": {
+   "knob": "neon"
+  }
+ },
+ "stomp": "ff3cc8",
+ "rocker": "3cdcff",
+ "frames": 64
+}

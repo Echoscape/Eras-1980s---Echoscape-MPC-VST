@@ -1,0 +1,1053 @@
+{
+ "presets": [
+  {
+   "folder": "Guitar",
+   "name": "Brown Sound",
+   "values": {
+    "volume": -3.7,
+    "delay_on": true,
+    "mod_on": true,
+    "dly_model": 4,
+    "dly_time": 380.0,
+    "feedback": 25.0,
+    "dly_mix": 15.0,
+    "mod_model": 2,
+    "rate": 0.6,
+    "amp_gain": 78.0,
+    "presence": 3.0,
+    "rev_model": 1,
+    "rev_mix": 18.0
+   },
+   "number": 0
+  },
+  {
+   "folder": "Guitar",
+   "name": "Paisley Lead",
+   "values": {
+    "volume": -5.8,
+    "dist_on": true,
+    "delay_on": true,
+    "mod_on": true,
+    "drive": 65.0,
+    "dly_time": 450.0,
+    "feedback": 40.0,
+    "dly_mix": 25.0,
+    "mod_model": 1,
+    "rate": 0.3,
+    "amp_model": 1,
+    "amp_gain": 55.0,
+    "rev_model": 1,
+    "rev_mix": 30.0
+   }
+  },
+  {
+   "folder": "Guitar",
+   "name": "Jungle Top Hat",
+   "values": {
+    "volume": -6.5,
+    "dist_on": true,
+    "dist_model": 4,
+    "amp_model": 1,
+    "amp_gain": 65.0,
+    "middle": 3.0,
+    "rev_model": 4,
+    "rev_mix": 12.0
+   }
+  },
+  {
+   "folder": "Guitar",
+   "name": "Schoolboy Crunch",
+   "values": {
+    "volume": -2.0,
+    "amp_gain": 55.0,
+    "middle": 2.0,
+    "treble": 1.0,
+    "cab_model": 4,
+    "rev_model": 4,
+    "rev_mix": 8.0
+   }
+  },
+  {
+   "folder": "Guitar",
+   "name": "Dotted Eighth",
+   "values": {
+    "volume": -6.1,
+    "delay_on": true,
+    "dly_model": 1,
+    "dly_div": "1/4",
+    "feedback": 40.0,
+    "dly_mix": 35.0,
+    "amp_model": 5,
+    "treble": 2.0,
+    "cab_model": 3,
+    "rev_model": 1,
+    "rev_mix": 18.0
+   }
+  },
+  {
+   "folder": "Guitar",
+   "name": "Jangle Chorus",
+   "values": {
+    "volume": -2.8,
+    "mod_on": true,
+    "dyn_on": true,
+    "depth": 45.0,
+    "amp_model": 3,
+    "amp_gain": 25.0,
+    "cab_model": 2,
+    "threshold": -24.0,
+    "rev_model": 2,
+    "rev_mix": 18.0
+   }
+  },
+  {
+   "folder": "Guitar",
+   "name": "Hair Metal Rhythm",
+   "values": {
+    "in_on": true,
+    "pitch_on": false,
+    "dist_on": true,
+    "delay_on": false,
+    "mod_on": false,
+    "amp_on": true,
+    "cab_on": true,
+    "dyn_on": true,
+    "rev_on": true,
+    "master_on": true,
+    "dist_model": 2,
+    "drive": 60,
+    "amp_model": 1,
+    "amp_gain": 65,
+    "middle": -2,
+    "cab_model": 0,
+    "dyn_model": 2,
+    "gate": -60,
+    "rev_model": 1,
+    "rev_mix": 12,
+    "volume": -4.7
+   }
+  },
+  {
+   "folder": "Guitar",
+   "name": "New Wave Jangle",
+   "values": {
+    "in_on": true,
+    "pitch_on": false,
+    "dist_on": false,
+    "delay_on": true,
+    "mod_on": true,
+    "amp_on": true,
+    "cab_on": true,
+    "dyn_on": false,
+    "rev_on": true,
+    "master_on": true,
+    "amp_model": 5,
+    "amp_gain": 30,
+    "treble": 3,
+    "cab_model": 3,
+    "mod_model": 0,
+    "depth": 40,
+    "mod_mix": 35,
+    "dly_model": 1,
+    "dly_div": "1/8D",
+    "feedback": 30,
+    "dly_mix": 25,
+    "rev_model": 6,
+    "rev_mix": 20,
+    "volume": -3.7
+   }
+  },
+  {
+   "folder": "Guitar",
+   "name": "Goth Chorus Echo",
+   "values": {
+    "in_on": true,
+    "pitch_on": false,
+    "dist_on": false,
+    "delay_on": true,
+    "mod_on": true,
+    "amp_on": true,
+    "cab_on": true,
+    "dyn_on": false,
+    "rev_on": true,
+    "master_on": true,
+    "amp_model": 3,
+    "amp_gain": 25,
+    "cab_model": 7,
+    "mod_model": 0,
+    "rate": 0.4,
+    "depth": 80,
+    "mod_mix": 60,
+    "dly_model": 0,
+    "dly_div": "1/4",
+    "feedback": 45,
+    "dly_mix": 30,
+    "rev_model": 1,
+    "rev_mix": 35,
+    "volume": 0.7
+   }
+  },
+  {
+   "folder": "Minneapolis Funk",
+   "name": "Purple Scratch Funk",
+   "values": {
+    "in_on": true,
+    "pitch_on": false,
+    "dist_on": false,
+    "delay_on": false,
+    "mod_on": true,
+    "amp_on": true,
+    "cab_on": true,
+    "dyn_on": true,
+    "rev_on": true,
+    "master_on": true,
+    "preamp": 7,
+    "amp_model": 3,
+    "amp_gain": 25,
+    "bass": -3,
+    "treble": 4,
+    "cab_model": 2,
+    "mod_model": 0,
+    "rate": 0.9,
+    "depth": 30,
+    "mod_mix": 30,
+    "dyn_model": 0,
+    "threshold": -30,
+    "ratio": 6,
+    "attack": 2,
+    "rev_model": 4,
+    "rev_mix": 8,
+    "volume": -0.7
+   }
+  },
+  {
+   "folder": "Minneapolis Funk",
+   "name": "Dry Falsetto Funk Gtr",
+   "values": {
+    "in_on": true,
+    "pitch_on": false,
+    "dist_on": false,
+    "delay_on": false,
+    "mod_on": false,
+    "amp_on": true,
+    "cab_on": true,
+    "dyn_on": true,
+    "rev_on": false,
+    "master_on": true,
+    "preamp": 7,
+    "amp_model": 4,
+    "amp_gain": 20,
+    "bass": -6,
+    "middle": -2,
+    "treble": 5,
+    "cab_model": 2,
+    "dyn_model": 0,
+    "threshold": -32,
+    "ratio": 8,
+    "attack": 1,
+    "release": 80,
+    "machine": 7,
+    "volume": -4.1
+   }
+  },
+  {
+   "folder": "Minneapolis Funk",
+   "name": "Boogie Singing Lead",
+   "values": {
+    "in_on": true,
+    "pitch_on": false,
+    "dist_on": true,
+    "delay_on": true,
+    "mod_on": false,
+    "amp_on": true,
+    "cab_on": true,
+    "dyn_on": false,
+    "rev_on": true,
+    "master_on": true,
+    "dist_model": 0,
+    "drive": 60,
+    "dist_tone": 10,
+    "amp_model": 2,
+    "amp_gain": 70,
+    "middle": 3,
+    "cab_model": 7,
+    "dly_model": 1,
+    "dly_div": "1/8D",
+    "feedback": 35,
+    "dly_mix": 22,
+    "rev_model": 1,
+    "rev_mix": 22,
+    "volume": -7.6
+   }
+  },
+  {
+   "folder": "Minneapolis Funk",
+   "name": "Weeping Ballad Lead",
+   "values": {
+    "in_on": true,
+    "pitch_on": false,
+    "dist_on": true,
+    "delay_on": true,
+    "mod_on": true,
+    "amp_on": true,
+    "cab_on": true,
+    "dyn_on": false,
+    "rev_on": true,
+    "master_on": true,
+    "dist_model": 1,
+    "drive": 45,
+    "amp_model": 2,
+    "amp_gain": 72,
+    "middle": 4,
+    "presence": 2,
+    "cab_model": 7,
+    "mod_model": 0,
+    "rate": 0.6,
+    "depth": 25,
+    "mod_mix": 20,
+    "dly_model": 0,
+    "dly_time": 480,
+    "feedback": 40,
+    "dly_mix": 25,
+    "rev_model": 5,
+    "rev_mix": 30,
+    "decay": 70,
+    "volume": -7.7
+   }
+  },
+  {
+   "folder": "Minneapolis Funk",
+   "name": "Flanged Shred Solo",
+   "values": {
+    "in_on": true,
+    "pitch_on": false,
+    "dist_on": true,
+    "delay_on": true,
+    "mod_on": true,
+    "amp_on": true,
+    "cab_on": true,
+    "dyn_on": false,
+    "rev_on": true,
+    "master_on": true,
+    "dist_model": 0,
+    "drive": 80,
+    "amp_model": 6,
+    "amp_gain": 65,
+    "cab_model": 1,
+    "mod_model": 1,
+    "rate": 0.25,
+    "depth": 70,
+    "tweak": 70,
+    "mod_mix": 50,
+    "dly_model": 3,
+    "dly_div": "1/8",
+    "feedback": 30,
+    "dly_mix": 18,
+    "rev_model": 1,
+    "rev_mix": 18,
+    "volume": -3.7
+   }
+  },
+  {
+   "folder": "Minneapolis Funk",
+   "name": "Electric Sermon Lead",
+   "values": {
+    "in_on": true,
+    "pitch_on": false,
+    "dist_on": true,
+    "delay_on": true,
+    "mod_on": false,
+    "amp_on": true,
+    "cab_on": true,
+    "dyn_on": false,
+    "rev_on": true,
+    "master_on": true,
+    "dist_model": 2,
+    "drive": 60,
+    "amp_model": 2,
+    "amp_gain": 65,
+    "middle": 3,
+    "cab_model": 1,
+    "dly_model": 0,
+    "dly_time": 380,
+    "feedback": 25,
+    "dly_mix": 18,
+    "rev_model": 5,
+    "rev_mix": 25,
+    "volume": -8.4
+   }
+  },
+  {
+   "folder": "Minneapolis Funk",
+   "name": "Orange Box Crunch",
+   "values": {
+    "in_on": true,
+    "pitch_on": false,
+    "dist_on": true,
+    "delay_on": false,
+    "mod_on": false,
+    "amp_on": true,
+    "cab_on": true,
+    "dyn_on": false,
+    "rev_on": true,
+    "master_on": true,
+    "dist_model": 0,
+    "drive": 55,
+    "amp_model": 0,
+    "amp_gain": 45,
+    "cab_model": 0,
+    "rev_model": 4,
+    "rev_mix": 12,
+    "volume": -3.4
+   }
+  },
+  {
+   "folder": "Minneapolis Funk",
+   "name": "Synth Pop Chorus Clean",
+   "values": {
+    "in_on": true,
+    "pitch_on": false,
+    "dist_on": false,
+    "delay_on": true,
+    "mod_on": true,
+    "amp_on": true,
+    "cab_on": true,
+    "dyn_on": false,
+    "rev_on": true,
+    "master_on": true,
+    "amp_model": 3,
+    "amp_gain": 20,
+    "treble": 3,
+    "cab_model": 3,
+    "mod_model": 0,
+    "rate": 0.8,
+    "depth": 60,
+    "mod_mix": 50,
+    "dly_model": 5,
+    "dly_div": "1/8D",
+    "feedback": 30,
+    "dly_mix": 20,
+    "rev_model": 6,
+    "rev_mix": 28,
+    "volume": -0.6
+   }
+  },
+  {
+   "folder": "Minneapolis Funk",
+   "name": "Telecaster Bite",
+   "values": {
+    "in_on": true,
+    "pitch_on": false,
+    "dist_on": true,
+    "delay_on": false,
+    "mod_on": false,
+    "amp_on": true,
+    "cab_on": true,
+    "dyn_on": true,
+    "rev_on": true,
+    "master_on": true,
+    "dist_model": 6,
+    "drive": 40,
+    "amp_model": 0,
+    "amp_gain": 40,
+    "treble": 3,
+    "cab_model": 2,
+    "dyn_model": 0,
+    "threshold": -24,
+    "ratio": 4,
+    "rev_model": 4,
+    "rev_mix": 10,
+    "volume": -5.4
+   }
+  },
+  {
+   "folder": "Minneapolis Funk",
+   "name": "Linn Gated Drums",
+   "values": {
+    "in_on": true,
+    "pitch_on": false,
+    "dist_on": false,
+    "delay_on": false,
+    "mod_on": false,
+    "amp_on": false,
+    "cab_on": false,
+    "dyn_on": true,
+    "rev_on": true,
+    "master_on": true,
+    "dyn_model": 1,
+    "threshold": -20,
+    "ratio": 4,
+    "rev_model": 0,
+    "decay": 45,
+    "rev_mix": 35,
+    "machine": 7,
+    "volume": -6.1
+   }
+  },
+  {
+   "folder": "Minneapolis Funk",
+   "name": "Falsetto Plate Vox",
+   "values": {
+    "in_on": true,
+    "pitch_on": false,
+    "dist_on": false,
+    "delay_on": true,
+    "mod_on": false,
+    "amp_on": false,
+    "cab_on": false,
+    "dyn_on": true,
+    "rev_on": true,
+    "master_on": true,
+    "preamp": 4,
+    "dyn_model": 5,
+    "threshold": -24,
+    "dly_model": 1,
+    "dly_div": "1/8D",
+    "feedback": 20,
+    "dly_mix": 12,
+    "rev_model": 2,
+    "rev_mix": 30,
+    "predelay": 45,
+    "volume": -5.1
+   }
+  },
+  {
+   "folder": "Minneapolis Funk",
+   "name": "Synth Bass Squelch",
+   "values": {
+    "in_on": true,
+    "pitch_on": false,
+    "dist_on": false,
+    "delay_on": false,
+    "mod_on": true,
+    "amp_on": true,
+    "cab_on": true,
+    "dyn_on": true,
+    "rev_on": false,
+    "master_on": true,
+    "amp_model": 7,
+    "amp_gain": 40,
+    "cab_model": 6,
+    "mod_model": 7,
+    "depth": 60,
+    "mod_mix": 70,
+    "dyn_model": 0,
+    "threshold": -26,
+    "ratio": 5,
+    "volume": -2.5
+   }
+  },
+  {
+   "folder": "Minneapolis Funk",
+   "name": "Funk Slap Bass",
+   "values": {
+    "in_on": true,
+    "pitch_on": false,
+    "dist_on": false,
+    "delay_on": false,
+    "mod_on": false,
+    "amp_on": false,
+    "cab_on": false,
+    "dyn_on": true,
+    "rev_on": false,
+    "master_on": true,
+    "preamp": 5,
+    "in_gain": 3,
+    "dyn_model": 0,
+    "threshold": -30,
+    "ratio": 6,
+    "attack": 1,
+    "machine": 7,
+    "m_high": 2,
+    "volume": -1.0
+   }
+  },
+  {
+   "folder": "Minneapolis Funk",
+   "name": "Paisley Mix Bus",
+   "values": {
+    "in_on": false,
+    "pitch_on": false,
+    "dist_on": false,
+    "delay_on": false,
+    "mod_on": false,
+    "amp_on": false,
+    "cab_on": false,
+    "dyn_on": true,
+    "rev_on": false,
+    "master_on": true,
+    "dyn_model": 1,
+    "dyn_pos": "Post",
+    "threshold": -16,
+    "ratio": 2,
+    "machine": 2,
+    "m_drive": 30,
+    "m_high": 1.5,
+    "volume": -2.1
+   }
+  },
+  {
+   "folder": "Bass",
+   "name": "Slap Pop",
+   "values": {
+    "volume": -1.4,
+    "amp_on": false,
+    "cab_on": false,
+    "dyn_on": true,
+    "rev_on": false,
+    "preamp": 5,
+    "dyn_model": 1,
+    "threshold": -24.0,
+    "ratio": 5.0,
+    "machine": 2,
+    "m_high": 2.0
+   }
+  },
+  {
+   "folder": "Bass",
+   "name": "Chorus Fretless",
+   "values": {
+    "volume": 4.4,
+    "mod_on": true,
+    "amp_on": false,
+    "cab_on": false,
+    "preamp": 7,
+    "rate": 0.6,
+    "depth": 40.0,
+    "mod_mix": 40.0,
+    "rev_model": 4,
+    "rev_mix": 12.0
+   }
+  },
+  {
+   "folder": "Bass",
+   "name": "Metal Pick",
+   "values": {
+    "volume": -0.8,
+    "dist_on": true,
+    "rev_on": false,
+    "dist_model": 1,
+    "drive": 35.0,
+    "dist_mix": 50.0,
+    "amp_model": 7,
+    "amp_gain": 50.0,
+    "cab_model": 5
+   }
+  },
+  {
+   "folder": "Bass",
+   "name": "Synth Octave",
+   "values": {
+    "volume": -3.1,
+    "mod_on": true,
+    "amp_on": false,
+    "cab_on": false,
+    "dyn_on": true,
+    "rev_on": false,
+    "mod_model": 7,
+    "mod_mix": 70.0
+   }
+  },
+  {
+   "folder": "Bass",
+   "name": "Rack DI",
+   "values": {
+    "volume": -3.0,
+    "amp_on": false,
+    "cab_on": false,
+    "dyn_on": true,
+    "rev_on": false,
+    "preamp": 2,
+    "dyn_model": 1,
+    "machine": 7
+   }
+  },
+  {
+   "folder": "Drums",
+   "name": "Gated Snare",
+   "values": {
+    "volume": -6.7,
+    "amp_on": false,
+    "cab_on": false,
+    "dyn_on": true,
+    "dyn_model": 1,
+    "threshold": -18.0,
+    "decay": 40.0,
+    "rev_mix": 40.0,
+    "machine": 2
+   }
+  },
+  {
+   "folder": "Drums",
+   "name": "Drum Machine",
+   "values": {
+    "volume": -1.8,
+    "amp_on": false,
+    "cab_on": false,
+    "preamp": 6,
+    "rev_model": 4,
+    "rev_mix": 15.0,
+    "machine": 3,
+    "m_drive": 30.0
+   }
+  },
+  {
+   "folder": "Drums",
+   "name": "Arena Rock",
+   "values": {
+    "volume": -3.4,
+    "amp_on": false,
+    "cab_on": false,
+    "dyn_on": true,
+    "dyn_model": 3,
+    "rev_model": 5,
+    "decay": 50.0,
+    "machine": 2
+   }
+  },
+  {
+   "folder": "Drums",
+   "name": "Reverse Swell",
+   "values": {
+    "volume": -3.1,
+    "amp_on": false,
+    "cab_on": false,
+    "rev_model": 3,
+    "decay": 50.0,
+    "rev_mix": 50.0,
+    "machine": 7
+   }
+  },
+  {
+   "folder": "Drums",
+   "name": "Walkman Beat",
+   "values": {
+    "volume": -3.1,
+    "amp_on": false,
+    "cab_on": false,
+    "rev_on": false,
+    "machine": 6,
+    "m_drive": 45.0
+   }
+  },
+  {
+   "folder": "Drums",
+   "name": "Big Room Toms",
+   "values": {
+    "in_on": true,
+    "pitch_on": false,
+    "dist_on": false,
+    "delay_on": false,
+    "mod_on": false,
+    "amp_on": false,
+    "cab_on": false,
+    "dyn_on": true,
+    "rev_on": true,
+    "master_on": true,
+    "mic": 4,
+    "dyn_model": 4,
+    "threshold": -22,
+    "rev_model": 4,
+    "rev_mix": 30,
+    "machine": 2,
+    "m_drive": 30,
+    "volume": -3.3
+   }
+  },
+  {
+   "folder": "Vocals",
+   "name": "Synth Pop",
+   "values": {
+    "volume": -5.4,
+    "delay_on": true,
+    "mod_on": true,
+    "amp_on": false,
+    "cab_on": false,
+    "dyn_on": true,
+    "dly_div": "1/8",
+    "feedback": 20.0,
+    "dly_mix": 15.0,
+    "depth": 25.0,
+    "mod_mix": 25.0,
+    "dyn_model": 1,
+    "rev_model": 6
+   }
+  },
+  {
+   "folder": "Vocals",
+   "name": "Power Ballad",
+   "values": {
+    "volume": -5.5,
+    "delay_on": true,
+    "amp_on": false,
+    "cab_on": false,
+    "dyn_on": true,
+    "preamp": 4,
+    "dly_model": 3,
+    "dly_time": 420.0,
+    "dly_mix": 15.0,
+    "dyn_model": 4,
+    "threshold": -22.0,
+    "rev_model": 1,
+    "decay": 60.0,
+    "rev_mix": 30.0
+   }
+  },
+  {
+   "folder": "Vocals",
+   "name": "Doubler",
+   "values": {
+    "volume": 0.8,
+    "pitch_on": true,
+    "amp_on": false,
+    "cab_on": false,
+    "pitch_mode": "Doubler",
+    "fine": 10.0,
+    "pitch_mix": 60.0,
+    "rev_model": 2,
+    "rev_mix": 20.0
+   }
+  },
+  {
+   "folder": "Vocals",
+   "name": "Talk Box",
+   "values": {
+    "volume": -11.4,
+    "mod_on": true,
+    "mod_model": 4,
+    "depth": 55.0,
+    "tweak": 60.0,
+    "mod_mix": 100.0,
+    "amp_model": 1,
+    "amp_gain": 50.0,
+    "rev_model": 4,
+    "rev_mix": 10.0
+   }
+  },
+  {
+   "folder": "Vocals",
+   "name": "Hair Metal Shout",
+   "values": {
+    "volume": -4.1,
+    "delay_on": true,
+    "amp_on": false,
+    "cab_on": false,
+    "dyn_on": true,
+    "preamp": 1,
+    "in_gain": 6.0,
+    "warmth": 50.0,
+    "dly_time": 160.0,
+    "dly_mix": 12.0,
+    "dyn_model": 4,
+    "threshold": -26.0,
+    "ratio": 8.0,
+    "rev_model": 1,
+    "rev_mix": 20.0
+   }
+  },
+  {
+   "folder": "Vocals",
+   "name": "Power Ballad Vox",
+   "values": {
+    "in_on": true,
+    "pitch_on": false,
+    "dist_on": false,
+    "delay_on": true,
+    "mod_on": false,
+    "amp_on": false,
+    "cab_on": false,
+    "dyn_on": true,
+    "rev_on": true,
+    "master_on": true,
+    "preamp": 4,
+    "dyn_model": 5,
+    "threshold": -22,
+    "dly_model": 0,
+    "dly_time": 420,
+    "feedback": 25,
+    "dly_mix": 15,
+    "rev_model": 5,
+    "rev_mix": 30,
+    "volume": -5.3
+   }
+  },
+  {
+   "folder": "Mix Bus",
+   "name": "Big Desk Glue",
+   "values": {
+    "volume": -3.6,
+    "in_on": false,
+    "amp_on": false,
+    "cab_on": false,
+    "dyn_on": true,
+    "rev_on": false,
+    "dyn_model": 1,
+    "dyn_pos": "Post",
+    "threshold": -14.0,
+    "attack": 30.0,
+    "release": 100.0,
+    "machine": 2,
+    "m_drive": 30.0
+   }
+  },
+  {
+   "folder": "Mix Bus",
+   "name": "Gated Room",
+   "values": {
+    "in_on": false,
+    "amp_on": false,
+    "cab_on": false,
+    "decay": 30.0,
+    "rev_mix": 18.0,
+    "machine": 2,
+    "volume": 0.1
+   }
+  },
+  {
+   "folder": "Mix Bus",
+   "name": "Sampler Grit",
+   "values": {
+    "volume": -0.4,
+    "in_on": false,
+    "amp_on": false,
+    "cab_on": false,
+    "rev_on": false,
+    "machine": 3,
+    "m_drive": 30.0
+   }
+  },
+  {
+   "folder": "Mix Bus",
+   "name": "Chorus Wide",
+   "values": {
+    "volume": 4.3,
+    "in_on": false,
+    "mod_on": true,
+    "amp_on": false,
+    "cab_on": false,
+    "rev_on": false,
+    "depth": 25.0,
+    "mod_mix": 25.0,
+    "spread": 80.0,
+    "machine": 7
+   }
+  },
+  {
+   "folder": "Mix Bus",
+   "name": "Mixtape",
+   "values": {
+    "volume": -0.8,
+    "in_on": false,
+    "amp_on": false,
+    "cab_on": false,
+    "rev_on": false,
+    "machine": 4,
+    "m_drive": 35.0
+   }
+  },
+  {
+   "folder": "Mastering",
+   "name": "1984 Digital Master",
+   "values": {
+    "volume": -0.5,
+    "in_on": false,
+    "amp_on": false,
+    "cab_on": false,
+    "dyn_on": true,
+    "rev_on": false,
+    "dyn_model": 1,
+    "dyn_pos": "Post",
+    "threshold": -12.0,
+    "ratio": 2.0,
+    "machine": 5,
+    "m_high": 1.0
+   }
+  },
+  {
+   "folder": "Mastering",
+   "name": "Tape Master",
+   "values": {
+    "volume": -1.3,
+    "in_on": false,
+    "amp_on": false,
+    "cab_on": false,
+    "dyn_on": true,
+    "rev_on": false,
+    "dyn_model": 1,
+    "dyn_pos": "Post",
+    "threshold": -12.0,
+    "machine": 1,
+    "m_drive": 25.0
+   }
+  },
+  {
+   "folder": "Mastering",
+   "name": "Cassette Single",
+   "values": {
+    "volume": 0.8,
+    "in_on": false,
+    "amp_on": false,
+    "cab_on": false,
+    "rev_on": false,
+    "machine": 4,
+    "m_drive": 25.0
+   }
+  },
+  {
+   "folder": "Mastering",
+   "name": "Radio Loud",
+   "values": {
+    "volume": -2.5,
+    "in_on": false,
+    "amp_on": false,
+    "cab_on": false,
+    "dyn_on": true,
+    "rev_on": false,
+    "dyn_model": 7,
+    "dyn_pos": "Post",
+    "threshold": -10.0,
+    "machine": 2,
+    "m_drive": 30.0,
+    "m_high": 2.0
+   }
+  },
+  {
+   "folder": "Mastering",
+   "name": "Clean Glue",
+   "values": {
+    "volume": 0.7,
+    "in_on": false,
+    "amp_on": false,
+    "cab_on": false,
+    "dyn_on": true,
+    "rev_on": false,
+    "dyn_model": 5,
+    "dyn_pos": "Post",
+    "threshold": -10.0,
+    "ratio": 2.0
+   }
+  },
+  {
+   "folder": "Mastering",
+   "name": "Chrome CD Master",
+   "values": {
+    "in_on": false,
+    "pitch_on": false,
+    "dist_on": false,
+    "delay_on": false,
+    "mod_on": false,
+    "amp_on": false,
+    "cab_on": false,
+    "dyn_on": true,
+    "rev_on": false,
+    "master_on": true,
+    "dyn_model": 7,
+    "dyn_pos": "Post",
+    "threshold": -10,
+    "machine": 5,
+    "m_high": 2,
+    "volume": -2.3
+   }
+  }
+ ]
+}
